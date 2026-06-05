@@ -1,0 +1,16 @@
+# n8n
+.n8n/
+*.env
+.env.local
+
+# Secrets — NEVER commit these
+secrets.txt
+credentials.json
+bot_token.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
